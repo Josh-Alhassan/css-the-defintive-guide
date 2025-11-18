@@ -38,7 +38,7 @@ It's also possible to define `alternate stylesheets.` These are defined by makin
 
 Should a browser be able to use alternate stylesheet, it will use the values of the link element's `title` attribute to generate a list og style alternatives. So you could write the following:
 
-```
+```html
 <link rel="stylesheet" type="text/css" href="sheet1.css" title="Default">
 
 <link rel="alternate stylesheet" type="text/css" href="bigtext.css" title="Big Text" >
@@ -61,7 +61,7 @@ Users could thenm pick the style they want to use, and the browser would switch 
 ### The `@import` Directive
 * the `@import` directive is very similar to `link:`.
 
-```
+```css
 @import url(sheet2.css);
 ```
 
@@ -69,7 +69,7 @@ Users could thenm pick the style they want to use, and the browser would switch 
 
 * `@import` is found inside the `style` container. It must be placed before the other CSS rules or it won't work at all.
 
-```
+```html
 <style type="text/css">
 @import url(styles.css); /* import comes first */
 
@@ -83,7 +83,7 @@ h1 {
 
 * As with `link`, you can restrict imported stylesheets to one or more media by providing media descriptors after the stylesheet's URL
 
-```
+```css
 @import url(sheet2.css) all;
 @import url(blueworld.css) screen;
 @import url(zany.css) projection, print;
@@ -91,7 +91,7 @@ h1 {
 
 * `@import` can be very useful if you have an external stylesheet that needs to use the styloes found in other external stylesheets.
 
-```
+```css
 @import url(http://example.org/library/layout.css);
 @import url(basic-text.css);
 @import url(printer.css) print;
@@ -108,7 +108,7 @@ h1 {
 ### Inline Styles
 * For cases where you want to just assign a few styles to one individual element, without the need for embedded or external stylesheets, emply the HTML attribute `style` to set an inline style:
 
-```
+```html
 <p style="color: gray"> The most wonderful of all breakfast foods is the waffle-a ridged and cratered slab of home-cooked, fluffy goodness...
 </p>
 ```
@@ -122,7 +122,7 @@ h1 {
 ### Markup
 * _There is no markup in stylesheet_. The one exception is HTML comment markup, which is permitted inside `style` elements for historical reasons:
 
-```
+```html
 <style type="text/css"> <!--
 h1 {
     color: maroon;
@@ -168,7 +168,7 @@ That's it.
 ```
 * It is important to note that CSS comments cannot be nested.
 
-```
+```css
 /* This is a comment, in which we find
 another comment, which is WRONG
     /* Another comment */
@@ -184,7 +184,7 @@ With _media queries_, an author can define the media environment in which a give
 ### Simple Media Queries
 Suppose we want some differing styles for situations where the styles are shown in a projection setting, such as a slide show. Here are two very simple bits of CSS:
 
-```
+```css
 h1 {color: maroon;}
 
 @media projection {
@@ -214,7 +214,7 @@ These are simple labels for different kinds of media:
 
 * They are very similar to media queries in structure. Consider a situation where you want to apply color to element if `color` is a supported property. That would look like this:
 
-```
+```css
 @supports (color: black) {
     body {color: black;}
     h1 {color: purple;}
@@ -235,13 +235,13 @@ These are simple labels for different kinds of media:
 
 * CSS allows you to create rules that are simple to change, edit, and apply to all the text elements you define.
 
-```
+```css
 h2 {color: gray;}
 ```
 ### Element Selectors
 * An element selector is most often an HTML element, but not always
 
-```
+```css
 html {color: black;}
 h1 {color: gray;}
 h2 {color: silver;}
@@ -252,7 +252,7 @@ h2 {color: silver;}
 * A value is either a single keyword or a space-seprated list of one or more keywords that are permitted for that property.
 * There are also some keywords that are separated by commas. When declaring multiple values, such as multiple background images, transition properties, and shadows, the declarations are separated with commas. Additionally, parameters in functions such as linear gradient and transforms, are comma separated, as the following examples shows:
 
-```
+```css
 .box {
     box-shadow: inset -1px -1px white, 3px 3px 3px rgba(0,0,0,0.2);
     background-image: url(myimage.png), linear-gradient(180deg, #FFF 0%, #000 100%);
@@ -321,7 +321,7 @@ Note: They are no limits to how many selectors you can group.
 
 * For example to select all `h1` elements that have a class attribute with any value and make their text silver
 
-```
+```css
 h1[class] {
     color: silver;
 }
@@ -340,7 +340,7 @@ a[href][title] {
 
 * For example, let's say you want to boldface any hyperlink that points to a certain document on the web server. This would look like something like:
 
-```
+```css
 a[href="http://www.css-discuss.org/about.html"] {
     font-weight: bold;
 }
@@ -360,6 +360,60 @@ a[href="http://www.css-discuss.org/about.html"] {
 
 * For example, suppose we want to select all links to PDF documents, but you don't know if they'll end in .pdf, .PDF, or even .Pdf. Here's how
 
-`a[href$='.PDF' i]`
+```css
+a[href$='.PDF' i]
+```
 
 * The case insensitivity option is available for all attribute selectors.
+
+
+## Using Document Structure
+* CSS is powerful because it uses the structure of documents to determine appropriate styles and how to apply them.
+
+### Understanding the Parent-Child Relationship
+* Much of the power of CSS is based on the _parent-child relationship_ of elements.
+
+* HTML documents are based on hierarchy of elements, which is visible in the "tree" view of the document.
+
+* Every element in the document is either the _parent_ or the _child_ of another element.
+
+* The terms "parent" and "child" are specific applications of the terms _ancestor_ and _descendant_. There's a difference between them: In tree view, if an element is exactly one level above or below another, then they have a parent-child relationship. If the parth from one element to another is traced through two or more levels, the elements have an ancestor-descendant relationship, but not a parent-child relationship.
+
+* The `html` element is also called the _root element_.
+
+### Descendant Selectors
+* Descendant selectors are also known as _contextual selectors_.
+* Defining descendant selectors is the act of creating rules that iperate in certain structural circumstances.
+
+```css
+h1 em {
+    color: gray;
+}
+```
+* This rule will make gray any text in an `em` element that is the descendant of an `h1` element.
+
+* In a descendant selector, the selector side of a rule is composed of two or more space-seperated selectors. The space between the selectors is an example of a _combinator_. Each space combinator can be translated as "***found within***", "**_which is part of_**", or "**_that is a descendant of_**"
+
+* `h1 em` can be read as "Any `em` element that is a descendant of an `h1` element."
+
+### Selecting Children
+* You might want to narrow your range to select an element that is a child of another element. To do this, you use the **child combinator**, which is the greater-than symbol (>)
+
+```css
+h1 > strong {
+    color: red
+}
+```
+
+### Selecting Adjacent Sibling Elements
+* To select an element that immediately follows another element with the same parent, you use the _adjacent-sibling combinator_, represented as a plus symbol (+). 
+
+```css
+/* To remove the top margin from a paragraph immediately following an h1 element write */
+h1 + p {
+    margin-top: 0;
+}
+```
+
+### Selecting Following Siblings
+* Selectors level 3 introduced a new sibling combinator called the `general` sibling combinator. This lets you select any element that follows another element when both element share the same parent, represented using the tilde (~) combinator

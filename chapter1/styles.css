@@ -196,3 +196,27 @@ img[src$=".jpg"] {
 img[src$=".png"] {
     height: normal;
 }
+
+/* ====== Using Document Structure ===== */
+
+h1 em { /* Descendant selector*/
+    color: gray;
+}
+
+ul ol ul em { /* Descendant selector */
+    color: red;
+}
+
+h1 > strong { /* Child selector */
+    color: red;
+}
+
+/* Adjacent Sibling Elements - ???? Research more */
+li + li {
+    font-weight: bold;
+}
+
+/* General Sibling Selector */
+h2 ~ ol {
+    font-style: italic;
+}
