@@ -1,0 +1,108 @@
+h1 { /* This entire thing is a "rule set"*/
+    color: blue; /* This is a "declaration"*/
+    font-size: 2em; /* This is another declaration */
+
+    /* Vender prefixing */
+    -webkit-border-radius: none ;
+    -moz-border-radius: none;
+    border-radius: none;
+}
+
+/* Media Queries */
+
+/* Default CSS for mobile (The "mobile-first" approach */
+.container {
+    width: 100%
+}
+
+/* Apply these styles only when the viewpport is 768px wide or larger */
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+        margin: 0 auto;
+    }
+}
+
+/* Apply these for even larger screens */
+@media (min-width: 1024px) {
+    .container {
+        width: 980px;
+    }
+}
+
+/* Protip: Always create a `media print` stylesheet to make your pages printer-friendly by hiding navigations, changing colors to black/white., etc */
+
+/* FEATURES QUERIES */
+
+/* Feature queries let you checj if a browser supports a specific CSS property/value before using it. */
+
+/* Check if the browser suppors Grid */
+@supports (display: grid) {
+    .container {
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Provide a fallback for browsers that don't */
+@supports not (display: grid) {
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+}
+
+
+/* LAB Exercise: From Book to the Browser */
+img {
+    width: 200px;
+    height: 200px;
+}
+
+@media (max-width: 600px) {
+    body {
+        background-color: orange;
+    }
+}
+
+/* @supports (filter: blur(5px)) {
+    body {
+        filter: blur(5px);
+    }
+} */
+
+/* CLASS AND ID SELECTORS */
+.warning {
+    font-weight: bold;
+}
+
+p.warning { /* This selector matches any p element that have a class of "warning" */
+    font-weight: bold; 
+}
+
+span.warning {
+    font-style: italic;
+}
+
+/* Mutiple classes */
+.urgent {
+    font-style: italic;
+}
+
+.warning.urgent {
+    background: silver;
+}
+
+p.warning.help {
+    background: red;
+}
+
+/* ID SELECTORS */
+#lead-para {
+    font-weight: bold;
+}
+
+#mostImportant {
+    color: red;
+    background: yellow
+}

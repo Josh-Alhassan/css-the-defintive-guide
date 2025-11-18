@@ -1,0 +1,76 @@
+/* Element selectors usecase aren for broad, baseline styles. "Reset" sstyles, typography */
+
+p {
+    color: #333;
+    line-height: 1.5;
+
+}
+
+/* Grouping Selector */
+h1, h2, h3 {
+    color: navy;
+}
+
+/* Grouping Declarations */
+.button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+}
+
+h1, h2, .subtitle {
+    font-family: "Helvetica", sans-serif;
+    margin-bottom: 0.5em;
+    color: #2c3e50;
+}
+
+/* Class Selectors */
+.warning {
+    background-color: yellow;
+}
+
+.btn {
+    /* ... styles all button */
+}
+
+.btn-large {
+    /* ... only large buttons */
+}
+
+.btn-primary {
+    /* ... Only primary buttons */
+}
+
+/* Target Buttons that are BOTH large AND primary */
+.btn-large.btn-primary {
+    /* ... */
+}
+
+.main-header {
+    font-size: 2.5em;
+}
+
+/* Target any image that has a title attribute */
+img[title] {
+    border: 2px solid red;
+}
+
+/* Selection based on exact attribute value*/
+input[type="submit"] {
+    background-color: green;
+}
+
+/* Selection based on partial attribute values (The Power Tool) */
+a[href^="https://"] {
+    /* ...(Starts with) Target secure links */
+}
+
+a[href$=".pdf"] {
+    /* ...(Ends with)  Targets PDF links */
+}
+
+a[href*="login"] {
+    /* ...(Contains) Targets any link to a login page */
+}
