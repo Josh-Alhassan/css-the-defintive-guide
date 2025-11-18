@@ -297,3 +297,69 @@ Note: They are no limits to how many selectors you can group.
 * The second difference is that instead of referencing values of the class attributes, ID selectors refer, unsurprisingly, to values found in id attributes.
 
 * Another similarity between classes and IDs is that IDs can be selected independently of an element. You know only that it will exist in each document, occur in an arbitrary element, and appear no more than once.
+
+### Deciding Between Class and ID
+* You may assign classes to any number of elements, as demostrated earlier. IDs, on the other ahdn, should be used once, and only once, within an HTML document. Therefore, if you have an element with an `id` value of `lead-para`, no other element in that document should have an `id` value of `lead-para`.
+
+* Having more than one of the same ID value in a document makes DOM scripting difficult, since functions like `getElementById()` depend on there being one, and only one, element with a give ID value.
+
+* Unlike class selectors, ID selectors can't be combined with other IDs, since ID attributes do not permit a space-separated list of words.
+
+* Another difference between class and `id` names is that IDs carry more weight when you're tyring to determine which styles should be applied to a given element.
+
+* Also note that class and ID selectors may be case-sensitive, depending on the document language. HTML defines class and ID values to be case-sensitive.
+
+## Attribute Selectors
+* When it comes to both class and ID selectors, what you're really doing is selecting values of attributes. 
+
+* In other markup languages, these class and ID selectors may not be available. To address this issue, CSS2 introduced _attribute selectors_, which can be used to select elements based on their attributes and the values of those attributes.
+
+* There are four general types of attribute selectors: _simple attribute selectors_, _exact attribute value selectors_, _partial-match attribute selectors_, and _leading-value attribute selectors._
+
+### Simple Attribute Selectors
+* If you want to select elements that have a certain attribute, regardless of that attribute's value, you can use a _simple attribute selector_. 
+
+* For example to select all `h1` elements that have a class attribute with any value and make their text silver
+
+```
+h1[class] {
+    color: silver;
+}
+
+img[alt] {
+    ... : ...
+}
+
+a[href][title] {
+    ... : ...
+}
+```
+
+### Selection Based on Exact Attribute Value
+* You can further narrow the selection process to encompass only those elements whose attributes are a certain value.
+
+* For example, let's say you want to boldface any hyperlink that points to a certain document on the web server. This would look like something like:
+
+```
+a[href="http://www.css-discuss.org/about.html"] {
+    font-weight: bold;
+}
+```
+
+### Selection Based on Partial values
+* Odds are that you'll want to select elements based on portions of their attribute values, rather than the full value. For such situations, CSS actually offers a variaty of options for matching substrings in an attributes's value.
+
+- [ ~= ] : Select elements whose value "contains" in a sepreated list of words
+- [ *= ] : Select elements whose value "contains" the substring
+- [ ^= ] : Select element whose value "begins" with
+- [ $= ] : Select elements whose values "ends" with
+- [ |= ] : Selects any element whose value "starts" with or "exactly" equal to.
+
+### The Case Insensitveity Identifier
+* CSS selectors level 4 introduces a case-insensitivity option to attribute selectors. Including `i` before the closing bracket will allow the selector to march attribute value case-insensitivity, regardless of docment language rules.
+
+* For example, suppose we want to select all links to PDF documents, but you don't know if they'll end in .pdf, .PDF, or even .Pdf. Here's how
+
+`a[href$='.PDF' i]`
+
+* The case insensitivity option is available for all attribute selectors.

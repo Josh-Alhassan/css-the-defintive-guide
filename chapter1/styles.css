@@ -106,3 +106,93 @@ p.warning.help {
     color: red;
     background: yellow
 }
+
+/* ======= Attribute Selector ======== */
+h1[class] { /* Simple attribute Selector */
+    color: silver
+}
+
+/* Styling all images with an `alt` attribute */
+img[alt] { /* Simple attribute Selector */
+    border: 3px solid red;
+}
+
+/* To boldface any element that include `title` information */
+*[title] {
+    font-weight: bold;
+}
+
+/* To boldface a text of any HTML hyperlink that has both href and a title attribute */
+a[href][title] {
+    font-weight: bold;
+}
+
+/* Selection based on Exact Values */
+a[href="http://www.w3.org/"][title="W3C Home"] {
+    font-size: 200%;
+}
+
+p[class="urgent warning"] {
+    font-size: 200%;
+}
+
+/* ===== Selection based on Partial attribute ======= */
+*[lang |="en"] {
+    color: purple;
+}
+
+/* You can match all images using the following selector */
+img[src |= "figure"] {
+    border: 1px solid gray;
+}
+
+*[class |= "btn"] {
+    border-radius: 5px;
+}
+
+/* Matching one word in a space-separated list */
+p[class ~= "warning"] {
+    color: indigo
+}
+
+span[class ~= "barren"] {
+    font-style: italic;
+    color: red;;
+}
+
+/* Matching Substring */
+span[class *= "cloud"] {
+    color: green;
+    font-weight: bold;
+}
+
+input[title *= "format"] {
+    background-color: #dedede;
+}
+
+*[class |= "btn"][class *= "-arrow"]:after {
+    content: "^";
+}
+
+/* Matching to a substring ^ */
+a[href^="http:"] {
+    /* background-color: orange; */
+    font-weight: bold;
+}
+
+/* Matching a substring at the end */
+a[href$=".pdf"] {
+    font-weight: bold;
+}
+
+img[src$=".gif"] {
+    width: 20px;
+}
+
+img[src$=".jpg"] {
+    width: 25px;
+}
+
+img[src$=".png"] {
+    height: normal;
+}
