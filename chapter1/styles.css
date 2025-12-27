@@ -220,3 +220,76 @@ li + li {
 h2 ~ ol {
     font-style: italic;
 }
+
+/* ========= Pseudo-Classes =========== */
+
+/* root pseudo-class element */
+
+:root {
+    border: 10px dotted gray;
+}
+
+body {
+    border: 10px solid black;
+}
+
+/* Selecting empty elements */
+p:empty {
+    display: none;
+}
+
+/* Selecting unique children */
+img:only-child {
+    border: 1px solid black;
+}
+
+/* only-of-type */
+a[href] img:only-of-type {
+    border: 5px solid blue
+}
+
+p:first-child {
+    font-weight: 900;
+    color: orange;
+}
+
+li:first-child {
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+p:only-child {
+    background-color: yellow;
+}
+
+/* Selecting first and last of a type */
+td:first-of-type {
+    border-left: 1px solid red;
+}
+
+td:last-of-type {
+    border-left: 1px solid green;
+}
+
+table:first-of-type:last-of-type {
+    background-color: red;;
+}
+
+/* Selecting every nth child */
+p:nth-child(1) {
+    color: indianred;
+    font-weight: bold;
+}
+
+p:nth-child(2) {
+    font-weight: bold;
+    background-color: orange;
+}
+
+li:nth-child(1) {
+    text-transform: lowercase;
+}
+
+ul > li:nth-child(3n + 1) {
+    text-transform: uppercase;
+}

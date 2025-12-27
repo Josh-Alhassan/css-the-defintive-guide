@@ -417,3 +417,135 @@ h1 + p {
 
 ### Selecting Following Siblings
 * Selectors level 3 introduced a new sibling combinator called the `general` sibling combinator. This lets you select any element that follows another element when both element share the same parent, represented using the tilde (~) combinator
+
+## Pseudo-Class Selectors
+* Pseudo class selects elements based on state or characteristics that are not present in the document tree
+
+* Pseudo-class selectors let you assign styles to what are, in effect, phantom classes that are inferred by the state of certian elements, or makrup patterns within the document, or even by the state of the document itself.
+
+### Combining Pseudo-Classes
+* CSS makes it possible to combine ("chain") pseudo-classes together. For examples, you can make unvisited links red when they're hovered and visited links maroon when they're hovered:
+
+```css
+a:link:hover {
+    color: red;
+}
+
+a:visited:hover {
+    color: maroon;
+}
+```
+
+* Note, a link cannot be both visited and unvisited, so a `:link:visited` doesn't make any sense and will never match anything.
+
+### Structural Pseudo-Classes
+* The majority of pseudo-classes are structural in nature; that is, they refer to the markup structure of the document. Most of them depend on patterns within the markup, such as choosing every third child paragraph, but others allow you to address specific types of elements.
+
+* All pseudo-classes, without exceptions, are a word preceded by a single colon (:), and they can appear anywhere in a selector.
+
+* Pseudo-classes always refer to the element to which they're attached, and no other.
+
+#### **Selecting the root element**
+* The pseudo-class `:root` selects the root element of the document.
+
+```css
+:root {
+    border: 10px dotted gray;
+}
+
+body {
+    border: 10px solid black;
+}
+```
+
+* In HTML documents, you can always select the `html` element directly, without having to use the `:root` pseudo-class. 
+
+**Note:** _There's a difference between the `html` and `:root` selectors in terms of specificity_
+
+#### **Selecting empty elements**
+* With pseudo-class `:empty`, you can select any element that has no children of any kind, including **text nodes**, which covers both text and whitespace.
+
+```css
+p:empty {
+    display: none;
+}
+```
+
+* As of late 2017, `:empty` is unique in that it's the only CSS selector that takes text nodes into consideration when determining matches. Every other type in Selectors level 3 considers only elements, and ignores text nodes entirely.
+
+#### **Selecting unique children**
+* If you've every wanted to select all the images that are wrapped by a hyperline lement, the `:only-child` pseudo-class is for you. It selects elements when they are the ONLY CHILD element of another element.
+
+```css
+img:only-child {
+    border: 1px solid black;
+}
+
+/* only-of-type */
+a[href] img:only-of-type {
+    border: 5px solid black;
+}
+```
+
+* Note: The difference is that `:only-of-type` will match any element that is the only of its type among all its siblings, whereas `:only-child` will only match if an element has no siblings at all.
+
+* The following code can be very useful in cases such as selecting images within paragraphs without having to worry about the presence of hyperlinks or other inline elements
+
+```css
+p > img:only-of-type {
+    float: right;
+    margin: 20px;
+}
+```
+
+* You can also use this pseudo-class to apply extra styles to ann `h2` when it's the only one in a section of a document, like this:
+```css
+section > h2:only-of-type {
+    font-size: 2.4rem;
+}
+```
+
+* One more thing to make clear, which is that `:one-of-type` refers ONLY to elements and nothing else. Consider the following
+```css
+p.unique:one-of-type {
+    color: red;
+}
+```
+
+```html
+<div>
+    <p class="unique"> This paragraph has a 'unique' class. </p>
+    <p> This paragraph doesn't have a class at all. </p>
+</div>
+```
+
+* In the above case, neither of the paragraphs will be selected. Because, there are two paragraphs that are descendants of the `div`, so neither of them can be the only one of their type.
+
+#### **Selecting first and last children**
+* The pseudo-class :first-child and :last-child is used to select elements that are the first children of other elements.
+
+* It's very common to want to apply special styling to the first and last child of an element.
+
+```css
+p:first-child {
+    /* ...:... */
+}
+
+li:last-child {
+    background-color: red;
+}
+```
+
+#### ** Selecting first and last of a type
+* In a manner similar to selecting the first and last children of an element, you can select first or last type of element within another element. This permits things like selecting the first table inside a given element, regardless of whatever elements come before it.
+
+```css
+table:first-of-type {
+    border-top: 2px solid gray;
+}
+```
+
+#### **Selecting every nth child**
+* Rather than define a literally infitnite number of named pseudo-classes, CSS has the `nth-child()` pseudo-class. By filling integers or even simple algebraic expressions into the parentheses, you can select any arbitrarily numbered child elements you like.
+
+* `:first-child` equivalent of `:nth-child` is the `nth-child(1)`

@@ -107,11 +107,11 @@
     </p>
 
     <!-- Child selector -->
-     <h1>This is <strong>very</strong> Important</h1>
-     <h1>This is <em>really <strong>very</strong></em>important.</h1>
+    <h1>This is <strong>very</strong> Important</h1>
+    <h1>This is <em>really <strong>very</strong></em>important.</h1>
 
-     <!-- Adjacent Sibling Elements -->
-      <div>
+    <!-- Adjacent Sibling Elements -->
+    <div>
         <ol>
             <li>List item 1</li>
             <li>List item 1</li>
@@ -125,12 +125,13 @@
             <li>Another list item</li>
             <li>Yet another list item</li>
         </ul>
-      </div>
+    </div>
 
-     <!-- General Sibling Selector -->
-      <div>
+    <!-- General Sibling Selector -->
+    <div>
         <h2>Sub Headings</h2>
-        <p>It is the case that not every heading can be a main heading. Some headings must be subheadings. Examples include:</p>
+        <p>It is the case that not every heading can be a main heading. Some headings must be subheadings. Examples
+            include:</p>
 
         <ol>
             <li>Headings that are less important</li>
@@ -145,7 +146,70 @@
             <li>Headings that are subsidiary to more important headlines</li>
             <li>Headings that like to be dominated</li>
         </ol>
-      </div>
+    </div>
+
+
+    <!-- ========= Pseudo-Class Selectors ====== -->
+    <!-- Selecting empty elements -->
+    <p></p>
+    <p> </p>
+    <p>
+    </p>
+    <p><!--a comment --></p>
+
+    <!-- Selecting unique element -->
+    <a href="http://w3.org/"><img src="w3.png" alt="W3C"></a>
+    <a href="http://w3.org/"><img src="w3.png" alt="">The W3C</a>
+    <a href="http://w3.org"><img src="w3.png" alt=""><em>The W3C</em></img></a>
+
+    <!-- only-of-type -->
+    <a href="http://w3.org/"><b>.</b><img src="w3.png" alt="W3C"></a>
+    <a href="http://w3.org/"><span><b>.</b><img src="w3.png" alt="W3C"></span></a>
+
+    <!-- Selecting first and last children -->
+    <div>
+        <p>These are the necessary steps</p>
+        <ul>
+            <li>Insert Key</li>
+            <li>Turn Key</li>
+            <li>Turn key <strong>clockwise</strong></li>
+            <li>Push accelerator</li>
+        </ul>
+        <p>Do <em>not</em>push the brake at the time as the accelerator</p>
+    </div>
+
+    <!-- Selectinf first and last of a typoe -->
+    <table>
+
+        <tr>
+            <th scope="row">Count</th>
+            <td>7</td>
+            <td>6</td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <th></th>
+            <td>Q</td>
+            <td>X</td>
+            <td>-</td>
+        </tr>
+    </table>
+
+    <!-- Selecting every nth child -->
+     <div>
+        <p>These are the necessary steps:</p>
+        <ul>
+            <li>Insert Key</li>
+            <li>Turn Key <strong>clockwise</strong></li>
+            <li>Grip steering wheel with hands</li>
+            <li>Push accelerator</li>
+            <li>Steer vehicle</li>
+            <li>Use brake as necessary</li>
+            <li>Try this out</li>
+        </ul>
+
+        <p>Do <em>not</em> push the brake at the same time as the accelerator</p>
+     </div>
 </body>
 
 </html>
