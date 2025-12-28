@@ -67,3 +67,38 @@
     background: #f5f5f5;
     padding: 10px;
 }
+
+/* ************** TEXT ALIGNMENT ************** */
+.text-container {
+    max-width: 500px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px;
+}
+
+.justify-default {
+    text-align: justify;
+    background: #f9f9f9;
+    padding: 15px;
+}
+
+.justify-center-last {
+    text-align: justify;
+    text-align-last: center;
+    background: #f0f8ff; 
+    padding: 15px;
+}
+
+.justify-right-last {
+    text-align: justify;
+    text-align-last: right;
+    background: #fff0f5;
+    padding: 15px;
+}
+
+.justify-justify-last {
+    text-align: justify;
+    text-align-last: justify;
+    background: #f0fff0;
+    padding: 15px;
+}
