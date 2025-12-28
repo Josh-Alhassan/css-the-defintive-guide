@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Text Properties</title>
+</head>
+<body>
+    <div class="container print-style">
+        <h2>Print Style (indented)</h2>
+        <p>This is the first paragraph with a 2em indent. Notice how the first line is indented but there's no space between paragraph</p>
+        <p>This second paragraph also has the same indent. The text flows continously like in a book or newspapar</p>
+    </div>
+
+    <div class="container web-style">
+        <h2>Web Style (Margin Separated)</h2>
+        <p>This paragraph has no indentation but has margin-bottom for separation.</p>
+        <p>This creates clear visual separation between paragraphs, which is standard for web content</p>
+    </div>
+
+    <div class="container">
+        <h2>Bibliography (Hanging Indent)</h2>
+        <ul class="bibliography">
+            <li>Meyer, E. 2020. CSS The Definitive Guide. O'Reilly Media.</li>
+            <li>Keith, J. 2017. Resilient Web Design. A Book Apart</li>
+            <li>Andrew, R. 2019. The New CSS Layout. A Book Apart.</li>
+        </ul>
+    </div>
+
+    <!-- TEXT ALIGNMENT -->
+     <div class="alignment-demo">
+        <div class="left-align">
+            <h3>Left Aligned (Default)</h3>
+            <p>This text is aligned to the left side. This is standard for English and other left-to-right languages</p>
+        </div>
+
+        <div class="center-align">
+            <h3>Centered Aligned</h3>
+            <p>This text is centered. Useful for titles, headings, or decorative elements.</p>
+        </div>
+
+        <div class="right-align">
+            <h3>Right Aligned</h3>
+            <p>This text is aligned to the right. Often used for dates, page numbers, or captions.</p>
+        </div>
+
+        <div class="justify-align">
+            <h3>Justified</h3>
+            <p>This text is justified to fill the width of the container. Notice how the spacing between words varies to create straign edges on both sides. Works best with hyphenation</p>
+        </div>
+
+        <div class="rtl-demo">
+            <h3>Right-to-Left (Arabic/Hebrew)</h3>
+            <p> إلى اليمين من مكتوب النص هذا. This shows logical alignment wit
+h text-align: start.</p>
+        </div>
+     </div>
+
+</body>
+</html>

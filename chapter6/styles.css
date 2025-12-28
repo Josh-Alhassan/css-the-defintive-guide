@@ -1,0 +1,69 @@
+
+/* Classic paragraph indent for print-style articles */
+.print-style p {
+    text-indent: 2em;
+    margin-bottom: 0;
+}
+
+/* Hanging indent for bibliography/citation */
+.bibliography li {
+    text-indent: -2em;
+    padding-left: 2em;
+    list-style-position: inside;
+    background-color: orange;
+}
+
+/* No indent + margin for web content (common pattern) */
+.web-style p {
+    text-indent: 0;
+    margin-bottom: 1.5rem;
+}
+
+/* COntainer styles for visualization */
+.container {
+    max-width: 600px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px;
+}
+
+
+/* ************** TEXT ALIGNMENT ************** */
+.alignment-demo {
+    max-width: 600px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px auto;
+}
+
+.left-align {
+    text-align: left;
+    background: #f0f8ff;
+    padding: 10px;
+}
+
+.center-align {
+    text-align: center;
+    padding: 10px;
+    background: #f0fff0;
+}
+
+.right-align {
+    text-align: right;
+    background: #fff0f5;
+    padding: 10px;
+}
+
+.justify-align {
+    text-align: justify;
+    background: #fffff0;
+    padding: 10px;
+    hyphens: auto;
+}
+
+.rtl-demo {
+    direction: rtl;
+    text-align: start;
+    background: #f5f5f5;
+    padding: 10px;
+}
