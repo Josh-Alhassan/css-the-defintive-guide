@@ -83,7 +83,39 @@ h text-align: start.</p>
       </div>
 
       <!-- INLINE ALIGNMENT - HEIGHT OF LINES -->
-       
+       <div class="line-height-demo">
+        <h1>Line Height Comparison</h1>
+
+        <div class="good-example">
+            <h2>Good: Unitless line-height (1.5)</h2>
+            <p>This text uses a unitless line-height. If we change the font-size, the line-height saclles proportionally. The spacing feels comfortable and readable</p>
+
+            <p style="font-size: 2rem;">Even with larger text, the line-height scales properly</p>
+        </div>
+
+        <div class="bad-example">
+            <h2>Bad: Fixed line-height (24px)</h2>
+            <p>This text uses a fixed pixel line-height. When the font-size changes, the line-height doesn't adjust.</p>
+            <p style="font-size: 2rem;">With larger text, the lines become too tight and overlap</p>
+        </div>
+
+        <div class="comparison">
+            <div class="tight">
+                <h3>line-height: 1.2 (Tight)</h3>
+                <p>This paragraph has tight line spacing. It's dense and economical but can be harder to read for extended periods. Useful for compact interfaces or captions</p>
+            </div>
+
+            <div class="normal">
+                <h3>line-height: 1.5 (normal)</h3>
+                <p>This paragraph has normal line spacing. It's comfortable for most body text and provides good readability. This is a safe default for web content</p>
+            </div>
+
+            <div class="loose">
+                <h3>line-height: 2 (loose)</h3>
+                <p>This paragraph has loose line spacing. It feels airy and luxurious but uses more vertical space. Good for peotry, pull quotes, or artistic layouts.</p>
+            </div>
+        </div>
+       </div>
 
 </body>
 </html>
