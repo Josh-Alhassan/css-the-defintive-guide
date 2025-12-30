@@ -430,18 +430,18 @@
     </div>
 
     <!-- SETTING TAB SIZES -->
-     <div class="tabsize-demo">
+    <div class="tabsize-demo">
         <h1>Tab Size Customization</h1>
 
         <p>The following code blocks show different tab sizes. Tabs are represented as → for clarity</p>
 
         <div class="code-block tabsize-2">
             function calculateTotal(item) {
-                → let total = 0;
-                → for (let item of items) {
-                    → → total += item.price * item.quantity;
-                → }
-                → return total;
+            → let total = 0;
+            → for (let item of items) {
+            → → total += item.price * item.quantity;
+            → }
+            → return total;
             }
         </div>
         <p>
@@ -450,41 +450,110 @@
 
         <div class="code-block tabsize-4">
             function calculateTotal(items) {
-                → let total = 0;
-                → for (let item of items) {
-                    → → total += item.price * item.quantity;
-                → }
-                → return total;
+            → let total = 0;
+            → for (let item of items) {
+            → → total += item.price * item.quantity;
+            → }
+            → return total;
             }
         </div>
         <p><code>tab-size: 4;</code> (Browser default, common in Python)</p>
 
         <div class="code-block tabsize-8">
             function calculateTotal(items) {
-                → let total = 0;
-                → for (let item of items) {
-                    → → total += item.price * item.quantity;
-                → }
-                → return total;
+            → let total = 0;
+            → for (let item of items) {
+            → → total += item.price * item.quantity;
+            → }
+            → return total;
             }
         </div>
         <p><code>tab-size: 8;</code>(Traditional Unix/C style)</p>
 
         <div style="background: #f5f5f5; padding: 20px; margin-top: 30px;">
             <h3>Important Note</h3>
-            <p><code>tab-size</code> only works when <code>white-space</code> is set to <code>pre</code>, <code>pre-wrap</code>, or <code>pre-line</code></p>
+            <p><code>tab-size</code> only works when <code>white-space</code> is set to <code>pre</code>,
+                <code>pre-wrap</code>, or <code>pre-line</code>
+            </p>
             <p>For browser compatibility, use vendor prefixes</p>
 
             <div class="code-block">
                 .tabbed-code {
-                    white-space: pre-wrap;
-                    -moz-tab-size: 4;
-                    -o-tab-size: 4;
-                    tab-size: 4;
+                white-space: pre-wrap;
+                -moz-tab-size: 4;
+                -o-tab-size: 4;
+                tab-size: 4;
                 }
             </div>
         </div>
-     </div>
+    </div>
+
+    <!-- WRAPPING AND HYPHENATION -->
+    <div class="wrapping-demo">
+        <h1>Text Wrapping & Breaking</h1>
+
+        <div class="demo-block normal-wrap">
+            <h3>Overflow-wrap: normal</h3>
+            <p>This is a paragraph with a <span class="long-word">supercalifragilisticexpialidocious</span> long word
+                that might overflow</p>
+            <p><strong>Behavior</strong> Words break only at allowed break points (spaces, hyphens</p>
+        </div>
+
+        <div class="demo-block break-word">
+            <h3>overflow-wrap: break-word</h3>
+            <p>This is a paragraph with a <span class="long-word">supercalifragilisticexpialidocious</span> long word
+                that might overflow</p>
+            <p><strong>Behavior:</strong> Unbreakable words can be broken at arbitrary points to prevent overflow</p>
+        </div>
+
+        <div class="demo-block anywhere">
+            <h3>overflow-wrap: anywhere</h3>
+            <p>This is a paragraph with a <span class="long-word">supercalifragilisticexpialidocious</span> long word
+            </p>
+
+            <p><strong>Behavior:</strong> Like break-word, but uses softer break opportunities first</p>
+        </div>
+
+        <div class="demo-block word-break-normal">
+            <h3>word-break: normal</h3>
+            <p>This is a paragraph with a <span class="long-word">supercalifragilisticexpialidocious</span> long word
+            </p>
+            <p>また、⽇本語のテキストも含まれています。</p>
+            <p><strong>Behavior:</strong> default line break rules for each language</p>
+        </div>
+
+        <div class="demo-block word-break-break-all">
+            <h3>word-break: break-all</h3>
+            <p>This is a paragraph with a <span class="long-word">supercalifragilisticexpialidocious</span> long word
+            </p>
+            <p>また、⽇本語のテキストも含まれています。</p>
+            <p><strong>Behavior:</strong> Lines may break between any characters. Good for CJK text</p>
+        </div>
+
+        <div class="demo-block word-break-keep-all">
+            <h3>word-break: keep-all</h3>
+            <p>This is a paragraph with a <span class="long-word">supercalifragilisticexpialidocious</span> long word
+            </p>
+            <p>また、⽇本語のテキストも含まれています。</p>
+            <p><strong>Behavior:</strong> Don't break words in CJK text, break normally elsewhere</p>
+        </div>
+
+        <div style="background: #e8f4f8; padding: 20px; margin-top: 30px; border-radius: 8px;">
+            <h3>When to Use Each</h3>
+
+            <ul>
+                <li><strong>overflow-wrap: break-word:</strong> User-generated content, URLs, emails</li>
+                <li><strong>word-break: break-all:</strong> Asian languages (Chinese, Japanese, Korean)</li>
+                <li><strong>word-break:keep-all:</strong> Mixed content where you
+                    want to preserve CJK words</li>
+                <li><strong>overflow-wrap: anywhere:</strong> Modern alternative to break-word with better line breaking
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- WRITING MODES -->
+     
 
 </body>
 

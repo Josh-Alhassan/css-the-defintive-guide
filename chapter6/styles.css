@@ -533,3 +533,55 @@ html {
     -moz-tab-size: 4;
     -o-tab-size: 4;
 }
+
+/* ***************** */
+/* Wrapping Text */
+/* ***************** */
+.wrapping-demo {
+    max-width: 700px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+}
+
+.demo-block {
+    margin-bottom: 25px;;
+    padding: 15px;
+    width: 250px;
+    background: #f8f9fa;
+}
+
+.normal-wrap {
+    overflow-wrap: normal;
+    background: #f0f8ff;
+}
+
+.break-word {
+    overflow-wrap: break-word;
+    background: #fff0f5;
+}
+
+.anywhere {
+    overflow-wrap: anywhere;
+    background: #f0fff0;
+}
+
+.word-break-normal {
+    word-break: normal;
+    background: #f9f9e8;
+}
+
+.word-break-break-all {
+    word-break: break-all;
+    background: #f5f0ff;
+}
+
+.word-break-keep-all {
+    word-break: keep-all;
+    background: #fff8f0;
+}
+
+.long-word {
+    color: #e74c3c;
+    font-weight: bold;
+}
