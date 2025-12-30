@@ -165,3 +165,93 @@ html {
     padding: 15px;
     flex: 1;
 }
+
+/* ******************************* */
+/* Vertical Alignment */
+/* ******************************* */
+
+.vertical-align-demo {
+    max-width: 700px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+}
+
+.icon-text {
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.icon {
+    vertical-align: middle;
+    width: 24px;
+    height: 24px;
+    background: #3498db;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* Scientific notation */
+.chemical {
+    font-size: 1.5rem;
+    font-family: 'Times New Roman', serif;
+}
+
+.subscript {
+    vertical-align: sub;
+    font-size: 0.7em;
+}
+
+.superscript {
+    vertical-align: super;
+    font-size: 0.7em;
+}
+
+/* Image alignment */
+.image-demo {
+    background: #f9f9f9;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.image-demo img {
+    width: 100px;
+    height: 100px;
+    background: #e0e0e0;
+    border: 2px solid #333;
+}
+
+.baseline img {
+    vertical-align: baseline;
+}
+
+.middle img {
+    vertical-align: middle;
+}
+
+.top img {
+    vertical-align: top;
+}
+
+.bottom img {
+    vertical-align: bottom;
+}
+
+.text-top img {
+    vertical-align: text-top;
+}
+
+.text-bottom img {
+    vertical-align: text-bottom;
+}
+
+/* Badge example */
+.badge {
+    vertical-align: super;
+    background: #e74c3c;
+    color: white;
+    font-size: 0.6em;
+    padding: 2px 6px;
+    border-radius: 10px;
+    margin-left: 5px;
+}

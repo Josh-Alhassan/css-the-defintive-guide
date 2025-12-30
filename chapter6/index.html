@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
     <title>Text Properties</title>
 </head>
+
 <body>
     <div class="container print-style">
         <h2>Print Style (indented)</h2>
-        <p>This is the first paragraph with a 2em indent. Notice how the first line is indented but there's no space between paragraph</p>
+        <p>This is the first paragraph with a 2em indent. Notice how the first line is indented but there's no space
+            between paragraph</p>
         <p>This second paragraph also has the same indent. The text flows continously like in a book or newspapar</p>
     </div>
 
@@ -29,7 +32,7 @@
     </div>
 
     <!-- TEXT ALIGNMENT -->
-     <div class="alignment-demo">
+    <div class="alignment-demo">
         <div class="left-align">
             <h3>Left Aligned (Default)</h3>
             <p>This text is aligned to the left side. This is standard for English and other left-to-right languages</p>
@@ -47,48 +50,54 @@
 
         <div class="justify-align">
             <h3>Justified</h3>
-            <p>This text is justified to fill the width of the container. Notice how the spacing between words varies to create straign edges on both sides. Works best with hyphenation</p>
+            <p>This text is justified to fill the width of the container. Notice how the spacing between words varies to
+                create straign edges on both sides. Works best with hyphenation</p>
         </div>
 
         <div class="rtl-demo">
             <h3>Right-to-Left (Arabic/Hebrew)</h3>
             <p> إلى اليمين من مكتوب النص هذا. This shows logical alignment wit
-h text-align: start.</p>
+                h text-align: start.</p>
         </div>
-     </div>
+    </div>
 
-     <!-- ALIGNING THE LAST LINE -->
-      <div class="text-container">
+    <!-- ALIGNING THE LAST LINE -->
+    <div class="text-container">
         <h2>Justify with text-align-last</h2>
-        
+
         <div class="justify-default">
             <h3>Default (text-align-last: auto)</h3>
-            <p>This paragraph uses standard justified text. Notice how the last line is left-aligned, which is the default behavior for justfied text.</p>
+            <p>This paragraph uses standard justified text. Notice how the last line is left-aligned, which is the
+                default behavior for justfied text.</p>
         </div>
 
         <div class="justify-center-last">
             <h3>text-align-last: center</h3>
-            <p>This paragraph has the last line centered, which often looks more polished than leaving it ragged left. This is useful for articles and formal documents.</p>
+            <p>This paragraph has the last line centered, which often looks more polished than leaving it ragged left.
+                This is useful for articles and formal documents.</p>
         </div>
 
         <div class="justify-right-last">
             <h3>text-align-last: right</h3>
-            <p>This paragraph aligns the last line to the right. This can create an interesting visual effect, especially in narrow columns or sidebar content</p>
+            <p>This paragraph aligns the last line to the right. This can create an interesting visual effect,
+                especially in narrow columns or sidebar content</p>
         </div>
 
         <div class="justify-justify-last">
             <h3>text-align-last: justify</h3>
-            <p>This paragraph forces even the last line to be justified. This creates very uniform blocks of text, similar to newspapare columns. The spacing might look awkward on very short lines</p>
+            <p>This paragraph forces even the last line to be justified. This creates very uniform blocks of text,
+                similar to newspapare columns. The spacing might look awkward on very short lines</p>
         </div>
-      </div>
+    </div>
 
-      <!-- INLINE ALIGNMENT - HEIGHT OF LINES -->
-       <div class="line-height-demo">
+    <!-- INLINE ALIGNMENT - HEIGHT OF LINES -->
+    <div class="line-height-demo">
         <h1>Line Height Comparison</h1>
 
         <div class="good-example">
             <h2>Good: Unitless line-height (1.5)</h2>
-            <p>This text uses a unitless line-height. If we change the font-size, the line-height saclles proportionally. The spacing feels comfortable and readable</p>
+            <p>This text uses a unitless line-height. If we change the font-size, the line-height saclles
+                proportionally. The spacing feels comfortable and readable</p>
 
             <p style="font-size: 2rem;">Even with larger text, the line-height scales properly</p>
         </div>
@@ -102,20 +111,75 @@ h text-align: start.</p>
         <div class="comparison">
             <div class="tight">
                 <h3>line-height: 1.2 (Tight)</h3>
-                <p>This paragraph has tight line spacing. It's dense and economical but can be harder to read for extended periods. Useful for compact interfaces or captions</p>
+                <p>This paragraph has tight line spacing. It's dense and economical but can be harder to read for
+                    extended periods. Useful for compact interfaces or captions</p>
             </div>
 
             <div class="normal">
                 <h3>line-height: 1.5 (normal)</h3>
-                <p>This paragraph has normal line spacing. It's comfortable for most body text and provides good readability. This is a safe default for web content</p>
+                <p>This paragraph has normal line spacing. It's comfortable for most body text and provides good
+                    readability. This is a safe default for web content</p>
             </div>
 
             <div class="loose">
                 <h3>line-height: 2 (loose)</h3>
-                <p>This paragraph has loose line spacing. It feels airy and luxurious but uses more vertical space. Good for peotry, pull quotes, or artistic layouts.</p>
+                <p>This paragraph has loose line spacing. It feels airy and luxurious but uses more vertical space. Good
+                    for peotry, pull quotes, or artistic layouts.</p>
             </div>
         </div>
-       </div>
+    </div>
+
+    <!-- Vertical Aligning Text -->
+    <div class="vertical-align-demo">
+        <h1>Vertical Alignment Examples</h1>
+
+        <div class="icon-text">
+            <h2>1. Icons with text</h2>
+            <p>
+                <span class="icon"></span>This icon is vertically aligned: middle
+            </p>
+            <p>
+                <span class="icon"></span> Notice how the icon sits perfectly centered with the text
+            </p>
+        </div>
+
+        <div>
+            <h2>2. Scientific Notation</h2>
+            <p class="chemical">
+                Water: H <span class="subscript">2</span>O
+            </p>
+            <p class="chemical">
+                Area of circle:πr <span class="superscript">2</span>
+            </p>
+            <p>
+                E = mc <span class="superscript">2</span>
+            </p>
+        </div>
+
+        <div class="image-demo">
+            <h2>3. Image Alignment Variations</h2>
+            <p>Text with image aligned: <span class="baseline"><img src="" alt=""></span></p>
+            <p>Text with image aligned: <span class="middle">middle<img></span></p>
+            <p>Text wiht image aligned: <span class="top">top</span></p>
+            <p>Text with Image aligned: <span class="bottom">bottom <img></span></p>
+            <p>Text with image aligned: <span class="text-top">text-top <img></sp an>
+            </p>
+            <p>Text with image aligned: <span class="text-bottom">text-bottom <i mg></span></p>
+        </div>
+
+        <div>
+            <h2>4. Badges and Labels</h2> <h3>Featured Product <span class="badge"> NEW </span>
+                </h3> <p>Sale Price: $99<span class="badge"> 50% OFF</span></p>
+        </div>
+        <div>
+            <h2>5. Form Element Alignment</h2>
+            <p>
+                <input type="checkbox" id="agree" style="vertical-align: middle;">
+                <label for="agree" style="vertical-align: middle;"> I agree to the terms and conditions</label>
+            </p>
+        </div>
+    </div>
 
 </body>
+
 </html>
