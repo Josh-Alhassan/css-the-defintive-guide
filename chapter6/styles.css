@@ -438,3 +438,57 @@ html {
 
     width: 100%;
 }
+
+
+/* ******************** */
+/* Whitespace Demo */
+/* ******************** */
+.whitespace-demo {
+    max-width: 700px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    font-family: monospace;
+    background: #f9f9f9;
+}
+
+.demo-block {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 2px solid #eee;
+    background: white;
+}
+
+.normal {
+    white-space: normal;
+    background: #f0f8ff;
+}
+
+.nowrap {
+    white-space: nowrap;
+    background: #fff0f5;
+    overflow-x: auto;
+}
+
+.pre {
+    white-space: pre;
+    background: #f0fff0;
+}
+
+.pre-wrap {
+    white-space: pre-wrap;
+    background: #f9f9e8;
+}
+
+.pre-line {
+    white-space: pre-line;
+    background: #f5f0ff;
+}
+
+.code-example {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 15px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+}
