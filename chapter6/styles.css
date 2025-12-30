@@ -362,3 +362,79 @@ html {
     padding: 10px;
     border-radius: 4px;
 }
+
+/* ******************* */
+/* Spacing and Alignment Interactions */
+/* ******************* */
+
+.spacing-alignment-demo {
+    max-width: 700px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+}
+
+.demo-block {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #eee;
+}
+
+.justify-demo {
+    text-align: justify;
+    background: #f8f9fa;
+    padding: 15px;
+}
+
+.justify-tight-words {
+    text-align: justify;
+    word-spacing: -0.1em;
+    background: #e8f4f8;
+    padding: 15px;
+}
+
+.justify-loose-words {
+    text-align: justify;
+    word-spacing: 0.3em;
+    background: #f8e8f0;
+    padding: 15px;
+}
+
+.center-tight-letters {
+    text-align: center;
+    letter-spacing: -0.03em;
+    background: #f9f9e8;
+    padding: 15px;
+}
+
+.center-loose-letters {
+    text-align: center;
+    letter-spacing: 0.2em;
+    background: #e8f9e8;
+    padding: 15px;
+}
+
+.headline-combo {
+    font-size: 1.8rem;
+    font-weight: 300;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    word-spacing: 0.2em;
+    color: #2c3e50;
+    margin: 20px 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.code-block {
+    font-family: 'Courier New', monospace;
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 15px;
+    border-radius: 4px;
+    letter-spacing: -0.02em;
+    word-spacing: -0.1em;
+
+    width: 100%;
+}

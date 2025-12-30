@@ -252,6 +252,84 @@
         </div>
      </div>
 
+     <!-- SPACING & ALIGNMENT INTERACTIONS -->
+      <div class="spacing-alignment-demo">
+        <h1>Spacing & Alignment Interactions</h1>
+
+        <div class="demo-block">
+            <h2>1. Justified Text with Different Word Spacing</h2>
+
+            <div class="justify-demo">
+                <h3>Default Justified Text</h3>
+                <p>This paragraph uses standard justified alignment. The browser automatically adjusts word spacing to create even edges on both sides. Sometimes this creates rivers of white space</p>
+            </div>
+
+            <div class="justify-tight-words">
+                <h3>Justified + Tight Word Spacing</h3>
+                <p>This paragraph combines justified alignment with reduced word spacing. The tighter word spacing creates a denser text block with less variation in word spacing</p>
+            </div>
+
+            <div class="justify-loose-words">
+                <h3>Justified + Loose Word Spacing</h3>
+                <p>This paragraph combines justified alignment with increased word spacing. The result is very open spacing between words, which can be useful for formal documents or print-like layouts</p>
+            </div>
+        </div>
+
+        <div class="demo-block">
+            <h2>2. Centered Text with Different Letter Spacing</h2>
+
+            <div class="center-tight-letters">
+                <h3>Centered + Tight Letter Spacing</h3>
+                <p>This text is centered with reduced letter spacing. The tight tracking creates a bold, compact appearance suitable for certain headlines for labels</p>
+            </div>
+
+            <div class="center-loose-letters">
+                <h3>Centered + Loose Letter Spacing</h3>
+                <p>This text is centerd with increased letter spacing. The wide tracking creates an elegant, formal appearance often used for invitations of high-end branding</p>
+            </div>
+        </div>
+
+        <div class="headline-combo">
+            Professional Typography Combines Multiple Properties
+        </div>
+
+        <div class="demo-block">
+            <h2>3. Practical Code Example</h2>
+            <div class="code-block">
+                <pre>
+                    /* Good typography practice */
+                    .heading {
+                        text-align: center;
+                        text-transform: uppercase;
+                        letter-spacing: 0.1em; /* Improves uppercase readability */
+                        word-spacing: 0.2em; /*Adds breathing room */
+                        line-height: 1.4; /* Controls Vertical rhythm */
+                    }
+
+                    .body-text {
+                        text-align: justify;
+                        word-spacing: normal; /* Let browser handle justification */
+                        letter-spacing: normal; /* Use font's natural spacing */
+                        hyphens: auto; /*Better justification on mobile */
+                    }
+                </pre>
+            </div>
+        </div>
+
+        <div class="demo-block">
+            <h2>4. Quick Reference: When to Use Each</h2>
+
+            <ul style="line-height: 1.8">
+                <li><strong>Increase word-spacing</strong> Formal documents, invitations, elegant headings</li>
+                <li><strong>Decrease word-spacing</strong> Headlines, space-constrained layouts, code comments</li>
+                <li><strong>Increase letter-spacing</strong> Uppercase text, headlines, decorative text, small text</li>
+                <li><strong>Decrease letter-spacing</strong> Bold headlines, compact labels, monospace fonts</li>
+                <li><strong>With text-align: justify</strong>Use normal word-spacing; let browser adjust</li>
+                <li><strong>With text-align: center:</strong>Letter-spacing can enhance the symmetrical look</li>
+            </ul>
+        </div>
+      </div>
+
 </body>
 
 </html>
