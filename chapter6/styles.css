@@ -492,3 +492,44 @@ html {
     border-radius: 4px;
     font-family: 'Courier New', monospace;
 }
+
+/* ******************* */
+/* Tab Size Customization */
+/* ******************* */
+
+.tabsize-demo {
+    max-width: 700px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    font-family: monospace;
+    padding: 20px;
+}
+
+.code-block {
+    white-space: pre;
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 4px;
+    overflow-x: auto;
+}
+
+.tabsize-2 {
+    tab-size: 2;
+}
+
+.tabsize-4 {
+    tab-size: 4; /* Default in most browsers */
+}
+
+.tabsize-8 {
+    tab-size: 8;
+}
+
+.tabsize-space {
+    tab-size: 4;
+    /* Show tab characters visually */
+    -moz-tab-size: 4;
+    -o-tab-size: 4;
+}

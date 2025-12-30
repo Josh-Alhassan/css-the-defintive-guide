@@ -429,6 +429,63 @@
 
     </div>
 
+    <!-- SETTING TAB SIZES -->
+     <div class="tabsize-demo">
+        <h1>Tab Size Customization</h1>
+
+        <p>The following code blocks show different tab sizes. Tabs are represented as → for clarity</p>
+
+        <div class="code-block tabsize-2">
+            function calculateTotal(item) {
+                → let total = 0;
+                → for (let item of items) {
+                    → → total += item.price * item.quantity;
+                → }
+                → return total;
+            }
+        </div>
+        <p>
+            <code>tab-size: 2;</code> (Common in JavaScript/Node.js projects)
+        </p>
+
+        <div class="code-block tabsize-4">
+            function calculateTotal(items) {
+                → let total = 0;
+                → for (let item of items) {
+                    → → total += item.price * item.quantity;
+                → }
+                → return total;
+            }
+        </div>
+        <p><code>tab-size: 4;</code> (Browser default, common in Python)</p>
+
+        <div class="code-block tabsize-8">
+            function calculateTotal(items) {
+                → let total = 0;
+                → for (let item of items) {
+                    → → total += item.price * item.quantity;
+                → }
+                → return total;
+            }
+        </div>
+        <p><code>tab-size: 8;</code>(Traditional Unix/C style)</p>
+
+        <div style="background: #f5f5f5; padding: 20px; margin-top: 30px;">
+            <h3>Important Note</h3>
+            <p><code>tab-size</code> only works when <code>white-space</code> is set to <code>pre</code>, <code>pre-wrap</code>, or <code>pre-line</code></p>
+            <p>For browser compatibility, use vendor prefixes</p>
+
+            <div class="code-block">
+                .tabbed-code {
+                    white-space: pre-wrap;
+                    -moz-tab-size: 4;
+                    -o-tab-size: 4;
+                    tab-size: 4;
+                }
+            </div>
+        </div>
+     </div>
+
 </body>
 
 </html>
