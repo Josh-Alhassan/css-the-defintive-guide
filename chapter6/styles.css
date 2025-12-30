@@ -255,3 +255,52 @@ html {
     border-radius: 10px;
     margin-left: 5px;
 }
+
+/* **************************** */
+/* Word Spacing Examples */
+/* **************************** */
+
+.word-spacing-demo {
+    max-width: 600px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.normal {
+    word-spacing: normal;
+    background: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.tight {
+    word-spacing: -0.1em;
+    background: #fff0f5;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.loose {
+    word-spacing: 0.5em;
+    background: #f0f8ff;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Real world Examples */
+.headline {
+    font-size: 1.rem;
+    font-weight: bold;
+    margin: 20px 0 10px 0
+}
+
+.code-comment {
+    word-spacing: -0.2em;
+    font-family: monospace;
+    color: #666;
+    background: #f5f5f5;
+    padding: 5px;
+}
