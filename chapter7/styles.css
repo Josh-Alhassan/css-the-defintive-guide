@@ -150,3 +150,125 @@
     height: 30%;
     background: #e74c3c;
 }
+
+/* ************************ */
+/* 2. Altering Element Display */
+/* ************************ */
+
+.display-demo {
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+.demo-container {
+    border: 2px solid #2c3e50;
+    padding: 15px;
+    margin-bottom: 30px;
+    background: white;
+}
+
+.block-example div {
+    display: block;
+    background: #3498db;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    border: 2px solid #2980b9;
+}
+
+.inline-example span {
+    display: inline;
+    background: #2ecc71;
+    color: white;
+    padding: 5px 10px;
+    margin: 5px;
+    border: 2px solid #27ae60;
+}
+
+.inline-block-example span {
+    display: inline-block;
+    background: #e74c3c;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    border: 2px solid #c0392b;
+    width: 100px; /* Can set dimensions!*/
+    height: 500px;
+    text-align: center;
+}
+
+.display-toggle {
+    background: #34495e;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.toggle-box {
+    padding: 10px;
+    margin: 10px 0;
+    background: #2c3e50;
+    cursor: pointer;
+    transition: all .3s;
+}
+
+.toggle-box:hover {
+    background: #3498db;
+}
+
+
+/* Block Formatting Content (BFC) */
+.block-boxes-demo {
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+.bfc-container {
+    border: 3px solid #2c3e50;
+    padding: 20px;
+    margin-bottom: 30px;
+    background: white;
+}
+
+.block-box {
+    background: #3498db;
+    color: white;
+    padding: 15px;
+    margin: 15px 0;
+    border: 2px solid #2980b9;
+}
+
+.block-box.special {
+    background: #2ecc71;
+    border-color: #27ae60;
+    margin: 30px 0; /* vertical margins collapse */
+}
+
+.margin-collapse-demo {
+    background: #34495e;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.collapse-container {
+    background: #2c3e50;
+    padding: 10px;
+}
+
+.box-a, .box-b {
+    background: #e74c3c;
+    padding: 20px;
+    margin: 30px 0; /* These margins will collapse! */
+}
+
+.no-collapse {
+    overflow: hidden; /* Creates a new BFC, prevents margin collapse */
+    padding: 1px;
+}
