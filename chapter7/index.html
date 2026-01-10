@@ -253,6 +253,52 @@
             </div>
         </div>
 
+        <!-- 3. HORIZONTAL FORMATTING RULES -->
+        <div class="horizontal-formatting-demo">
+            <h1>Horizontal Formatting of Block Boxes</h1>
+
+            <div class="containing-block">
+                <h2>Containing Block: 600px wide</h2>
+
+                <div class="block-box">
+                    <h3>Block Box: 400px width</h3>
+                    <p>Let's calculate the total horizontal space</p>
+                </div>
+            </div>
+
+            <div class="equation">
+                margin-left (20px) + border-left (2px) + padding-left (10px) width (400px) + padding-right (10px) + border-right (2px) + margin-right (20px) = 464px
+            </div>
+
+            <div class="visual-equation">
+                <div class="equation-part">
+                    margin-left <br> 20px
+                </div>
+                <div class="plus">+</div>
+                <div class="equation-part">2px</div>
+                <div class="equation-part">border-left <br>2px</div>
+                <div class="plus">+</div>
+                <div class="equation-part">padding-left <br>10px</div>
+                <div class="plus">+</div>
+                <div class="equation-part">width <br>400px</div>
+                <div class="plus">+</div>
+                <div class="equation-part">padding-right <br>10px</div>
+                <div class="plus">+</div>
+                <div class="equation-part">border-right <br>2px</div>
+                <div class="plus">+</div>
+                <div class="equation-part">margin-right <br>20px</div>
+                <div class="plus">=</div>
+                <div class="equation-part" style="background: #3498db; color: white;">464px <br>(total used)</div>
+            </div>
+
+            <div style="background: #e74c3c; color: white; padding: 15px; margin: 20px 0; border-radius: 4px;">
+                <h3>Important: Where's the remaning 136px?</h3>
+
+                <p>600px (containing block) - 464px (used space) = 136px unused horizontal space</p>
+                <p>This unused space becomes part of the margins (since margins can be auto)</p>
+            </div>
+        </div>
+
 
 
 

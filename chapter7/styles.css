@@ -272,3 +272,64 @@
     overflow: hidden; /* Creates a new BFC, prevents margin collapse */
     padding: 1px;
 }
+
+/* *********************** */
+/* Horizontal Formatting of Block Boxes */
+/* *********************** */
+
+.horizontal-formatting-demo {
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+.containing-block {
+    width: 600px;
+    border: 3px solid #2c3e50;
+    padding: 20px;
+    background: #ecf0f1;
+    margin-bottom: 30px;;
+}
+
+.block-box {
+    /* Let's calculate: 20 + 2 + 10 + 400 + 10 + 2 + 20 = 464 */
+    width: 400px;
+    padding: 10px;
+    border: 2px solid #3498db;
+    color: white;
+    box-sizing: content-box; /* Explicitly using content-box for clarity */
+}
+
+.equation {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    margin: 20px 0;
+    font-family: monospace;
+    border-radius: 4px;
+}
+
+.visual-equation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+    padding: 10px;
+    background: #f5f5f5;
+    border: 2px dashed #7f8c8d;
+}
+
+.equation-part {
+    padding: 10px;
+    margin: 0 5px;
+    background: white;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.plus {
+    margin: 0 10px;
+    font-size: 1.5rem;
+}
