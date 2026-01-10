@@ -299,6 +299,62 @@
             </div>
         </div>
 
+        <!-- 4. HORIZONTAL PROPERTIES AND AUTO -->
+         <div class="auto-demo">
+            <h1>Using `auto` for Horizontal Properties</h1>
+
+            <div class="demo-container">
+                <h2>Containing Block: 600px wide</h2>
+
+                <div class="example-box width-auto">
+                    <h3>width: auto; margin: 0;</h3>
+                    <p>The block fills the available width (600px - 40px padding = 560px)</p>
+
+                    <div class="code-display">width: auto; /* Calculated as 560px */</div>
+
+                </div>
+
+                <div class="example-box margin-auto">
+                    <h3>width: 40px; margin-left: auto; margin-right: auto;</h3>
+                    <p>Classic centering! Margins split the remaining space equally.</p>
+
+                    <div class="code-display">
+                        width: 400px; <br>
+                        margin-left: auto; /* Calculated as 80px */ <br>
+                        margin-right: auto; /* Calculated as 80px */
+                    </div>
+                    <p>Remaining space: 600px - (400px + 20px padding + 4px border) = 176px <br>
+                    Each margin gets: 176px / 2 = 88px 
+                    </p>
+                </div>
+
+                <div class="example-box mixed-auto">
+                    <h3>width: 400px; margin-left: 50px; margin-right: auto;</h3>
+                    <p>Right margin absorbs all remaining space</p>
+                    <div class="code-display">
+                        width: 400px <br>
+                        margin-left: 50px; <br>
+                        margin-right: auto; /* Calculated as 126px */
+                    </div>
+                    <p>Equation: 50 + 2 + 10 + 400 + 10 + 2 + margin-right = 600 <br>
+                    margin-right = 600 - 474 = 126px
+                    </p>
+                </div> 
+                
+                <div class="example-box all-auto">
+                    <h3>width: auto; margin-left: auto; margin-right: auto;</h3>
+                    <p>All three auto? width wins, margins get 0.</p>
+                    <div class="code-display">
+                        width: auto; /* Takes all available space */ <br>
+                        margin-left: auto; /* Gets 0 */ <br>
+                        margin-right: auto; /* Gets 0 */
+                    </div>
+                    <p>When width is auto, it expands to fill space, leaving no room for margins</p>
+                </div>
+
+            </div>
+         </div>
+
 
 
 

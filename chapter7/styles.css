@@ -333,3 +333,63 @@
     margin: 0 10px;
     font-size: 1.5rem;
 }
+
+
+/* ********************** */
+/* Horizontal Properties and auto */
+/* ********************** */
+
+.auto-demo {
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+.demo-container {
+    width: 600px;
+    border: 3px solid #2c3e50;
+    padding: 20px;
+    background: #ecf0f1;
+    margin-bottom: 30px;
+}
+
+.example-box {
+    padding: 10px;
+    border: 2px solid #3498db;
+    margin-bottom: 15px;
+    box-sizing: content-box;
+}
+
+.width-auto {
+    width: auto; /* Default for block elements */
+    margin: 0;
+}
+
+.margin-auto {
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.mixed-auto {
+    width: 400px;
+    margin-left: 50px;
+    margin-right: auto;
+}
+
+.all-auto {
+    width: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.code-display {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 10px;
+    margin: 10px 0;
+    font-family: monospace;
+    border-radius: 4px;
+}
