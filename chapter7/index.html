@@ -539,6 +539,58 @@
             </div>
            </div>
 
+           <!-- 28. CONTENTS DISPLAY  -->
+            <div class="contents-demo">
+                <h1>display: contents</h1>
+
+                <div class="demo-block">
+                    <h2>The "Disappearing" Element</h2>
+
+                    <div class="flex-container">
+                        <div class="flex-item">Flex Item 1</div>
+
+                        <div class="contents-wrapper">
+                            <div class="flex-item">Was inside wrapper</div>
+                            <div class="flex-item">Also inside wrapper</div>
+                        </div>
+
+                        <div class="flex-item">Flex Item 4</div>
+                    </div>
+
+                    <div class="warning-box">
+                        <strong>Important:</strong> The red wrapper with <code>display: contents</code> disappears from the box tree! <br>
+                        It's children become direct chidren of the flex container. The wrapper's background, border, and padding are ignored.
+                    </div>
+
+                    <div style="background: #f8f9fa; padding: 15px; margin-top: 20px;">
+                        <h3>How display: contents works</h3>
+
+                        <ol>
+                            <li>Element is removed from the box tree</li>
+                            <li>Children become children of element's parent</li>
+                            <li>Element's own styles (background, border, padding) are ignored</li>
+                            <li>Children inherit styles from the element</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="demo-block">
+                    <h2>Practical Use Case: Semantic Markup with Layout</h2>
+
+                    <div class="grid-container">
+                        <div class="grid-item">Grid Item 1</div>
+
+                        <section class="contents-wrapper" style="display: contents;">
+                            <header class="grid-item">Section Header</header>
+                            <article class="grid-item">Section Article</article>
+                            <footer class="grid-item">Section Footer</footer>
+                        </section>
+
+                        <div class="grid-item">Grid Item 5</div>
+                    </div>
+                </div>
+            </div>
+
 
 
 
