@@ -419,6 +419,126 @@
             </div>
           </div>
 
+          <!-- 5. Negative Margins -->
+           <div class="negative-margin-demo">
+            <h1>Negative Margins</h1>
+
+            <div class="demo-container">
+                <h2>Basic Negative Margins</h2>
+
+                <div class="box negative-left">
+                    <strong>margin-left: -50px</strong> <br>
+                    Pulls left outside container
+                </div>
+
+                <div class="box negative-right">
+                    <strong>margin-right: -50px</strong> <br>
+                    Extens right beyond container
+                </div>
+
+                <div class="box negative-top">
+                    <strong>margin-top: -30px;</strong> <br>
+                    Overlaps element above
+                </div>
+
+                <div class="box negative-bottom">
+                    <strong>margin-bottom</strong> <br>
+                    Next element moves up
+                </div>
+
+                <div class="box">
+                    Normal box after negative bottom margin
+                </div>
+            </div>
+
+            <div class="demo-container">
+                <h2>Creating Overlapping Effects</h2>
+                <div class="overlap-demo">
+                    <div class="layer-1">Layer 1</div>
+                    <div class="layer-2">Layer 2 (positioned)</div>
+                    <div class="layer-3">Layer 3 (positioned)</div>
+                </div>
+                <p>Negative margins can create similar effects without absolute positioning</p>
+            </div>
+
+            <div class="practical-example">
+                <h2>Practical Use: Card Hover Effects</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>Card 1</h3>
+                        <p>Hover to see negative margins-like effect using transform</p>
+                    </div>
+                    <div class="card">
+                        <h3>Card 2</h3>
+                        <p><code>transform: translateY(-10px)</code> is often better than negative margins for animations</p>
+                    </div>
+                    <div class="card">
+                        <h3>Card 3</h3>
+                        <p>Negative margins are static; transform are performant for animations</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: #e8f4f8; padding: 20px; margin-top: 30px;">
+                <h3>When to Use Negative Margins</h3>
+                
+                <ul>
+                    <li><strong>Overlapping elements</strong> (like badege on card) </li>
+                    <li><strong>Full-bleed sections</strong> (extending beyond container)</li>
+                    <li><strong>Micro-layout adjustments</strong> (pixel-perfect alignment)</li>
+                    <li><strong>Creating visual breaks</strong> between sections</li>
+                </ul>
+
+                <h3>When to Avoid Negative Margins</h3>
+                <ul>
+                    <li><strong>For animations</strong> (use transform instead)</li>
+                    <li><strong>When accessibility might be affected</strong></li>
+                    <li><strong>In complex/grid layouts</strong> (can break calculations)</li>
+                </ul>
+            </div>
+           </div>
+
+           <!-- 6. PERCENTAGES IN HORIZONTAL FORMATTING -->
+
+           <div class="percentage-demo">
+            <h1>Percentagee-Based Formatting</h1>
+
+            <div class="containing-block">
+                <h2>Containing Block: 600px wide</h2>
+
+                <div class="percentage-box">
+                    <h3>Box with Percentage Values</h3>
+                    <p><strong>width: 50%</strong> = 300px (50% of 600px)</p>
+                    <p><strong>padding: 5%</strong> = 30px all around (5% of 600px)</p>
+                    <p><strong>margin: 10% auto</strong> = 60px top/bottom (10% of 600px)</p>
+                    <p>Total horizontal: 300px + 60px + 4px = 364px</p>
+                </div>
+            </div>
+
+            <div class="demo-container">
+                <h2>Aspect Ratio hack (Before aspect-ratio property)</h2>
+                <div class="aspect-ratio">
+                    <div class="aspect-content">
+                        16:9 Aspect Ratio <br>
+                        padding-top: 56.25%
+                    </div>
+                </div>
+                <p><strong>Important:</strong> <code>padding-top: 56.25%</code> means 56.25% of the <strong>width</strong>!</p>
+            </div>
+
+            <div class="percentage-vertical">
+                <h2>The Critical Rule: Percentages are Based on CONTAINING BLOCK WIDTH</h2>
+                <div class="vertical-demo">
+                    <div class="vertical-inner">
+                        top: 10% (of height) <br>
+                        left: 25% (of width) <br>
+                        width: 50% (of width) <br>
+                        height: 30% (of height)
+                    </div>
+                </div>
+            </div>
+           </div>
+
 
 
 
