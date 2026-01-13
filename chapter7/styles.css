@@ -751,6 +751,104 @@
     border-radius: 4px;
 }
 
+/* ************************** */
+/* Other Display Values */
+/* ************************** */
+.other-display-demo {
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+.demo-block {
+    border: 3px solid #2c3e50;
+    padding: 20px;
+    margin-bottom: 30px;
+    background: white;
+}
+
+.table-container {
+    background: #ecf0f1;
+    padding: 20px;
+    border: 2px solid #bdc3c7;
+}
+
+/* CSS Table Display */
+.css-table {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.table-row {
+    display: table-row;
+}
+
+.table-cell {
+    display: table-cell;
+    padding: 10px;
+    border: 1px solid #7f8c8d;
+    background: white;
+}
+
+.table-header {
+    display: table-header-group;
+    font-weight: bold;
+    background-color: #3498db;
+    /* color: white; */
+}
+
+.list-container {
+    background: #f0fff0;
+    padding: 20px;
+    border: 2px solid #2ecc71;
+    margin-top: 30px;
+}
+
+.list-item {
+    display: list-item;
+    margin-left: 20px;
+    padding: 5px 0;
+}
+
+.run-in-example {
+    background: #fff0f5;
+    padding: 20px;
+    border: 2px solid #e74c3c;
+    margin-top: 30px;
+}
+
+.run-in-heading {
+    display: run-in;
+    font-weight: bold;
+    color: #e74c3c;
+    margin-right: 10px;
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.value-card {
+    background: #f8f9fa;
+    padding: 15px;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+}
+
+.value-name {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 5px;
+    font-family: 'Courier New', monospace;
+}
+
 /* Side note for article - Essense/Tips for Techincal Writing */
 /* 
 * How best can a beginner/intermediate or advance read this and understand it?

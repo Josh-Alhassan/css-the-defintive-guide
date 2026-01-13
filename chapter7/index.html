@@ -591,6 +591,128 @@
                 </div>
             </div>
 
+            <!-- 29. OTHER DISPLAY VALUES -->
+             <div class="other-display-demo">
+                <h1>Other Display Values</h1>
+
+                <div class="demo-block">
+                    <h2>Table Display Values</h2>
+
+                    <div class="table-container">
+                        <div class="css-table">
+                            <div class="table-header">
+                                <div class="table-row">
+                                    <div class="table-cell">Header 1</div>
+                                    <div class="table-cell">Header 2</div>
+                                    <div class="table-cell">Header 3</div>
+                                </div>
+                                
+                                <div class="table-row">
+                                    <div class="table-cell">Row 1, Cell 1</div>
+                                    <div class="table-cell">Row 1, Cell 2</div>
+                                    <div class="table-cell">Row 1, Cell 3</div>
+                                </div>
+
+                                <div class="table-row">
+                                    <div class="table-cell">Row 2, Cell 1</div>
+                                    <div class="table-cell">Row 2, Cell 2</div>
+                                    <div class="table-cell">Row 2, Cell 3</div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div style="background: #f8f9fa; padding: 15px">
+                            <h3>CSS Table vs HTML Table</h3>
+                            <p>CSS table display lets you create table layouts without HTML table elements</p>
+                            <p><strong>Use when:</strong> You need table layout for non-tabular data (forms, grids)</p>
+                            <p><strong>Don't use when</strong> You have actual tabular data (use HTML tables for accessibility)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="demo-block">
+                    <h2>List and Run-in Display</h2>
+
+                    <div class="list-container">
+                        <div class="list-item">First list item (display: list-item)</div>
+                        <div class="list-item">Second list item</div>
+                        <div class="list-item">Third list item</div>
+                    </div>
+
+                    <div class="run-in-example">
+                        <span class="run-in-heading">Run-in Heading</span> This text flows next to the heading because it has display: run-in
+                    </div>
+                </div>
+
+                <div class="demo-block">
+                    <h2>Specialiazed Display Values</h2>
+
+                    <div class="value-grid">
+                        <div class="value-card">
+                            <div class="value-name">table</div>
+                            <div>Behaves like an HTML <code>&lt;table&gt;</code> element</div>
+                        </div>
+
+                        <div class="value-card">
+                            <div class="value-name">inline-table</div>
+                            <div>Table that flows inline like an image</div>
+                        </div>
+
+                        <div class="value-card">
+                            <div class="value-name">table-row</div>
+                            <div>Behaves like &lt;tr&gt;</div>
+                        </div>
+
+                        <div class="value-card">
+                            <div class="value-name">table-cell</div>
+                            <div>Behaves like &lt;td&gt; or &lt;th&gt;</div>
+                        </div>
+
+                        <div class="value-card">
+                            <div class="value-name">list-item</div>
+                            <div>Generates a marker box and principal box</div>
+                        </div>
+
+                        <div class="value-card">
+                            <div class="value-name">run-in</div>
+                            <div>Makes element run into following block</div>
+                        </div>
+
+                        <div class="value-card">
+                            <div class="value-name">none</div>
+                            <div>Removes element from rendering entirely</div>
+                        </div>
+
+                        <div class="value-card">
+                            <div class="value-name">none</div>
+                            <div>Removes element from rendering entirely</div>
+                        </div>
+
+                        <div class="value-card">
+                            <div class="value-name">inherit</div>
+                            <div>Inherits display value from parent</div>
+                        </div>
+                    </div>
+
+                    <div style="background: #34495e; color: white; padding: 20px; margin-top: 20px;">
+                        <h3>Modern Layout vs Table Display</h3>
+                        <p><strong>For most layouts today, use</strong></p>
+                        <ul>
+                            <li><code>display: flex</code> for one-dimensional layouts</li>
+                            <li><code>display: grid</code> for two-dimensional layouts</li>
+                            <li><code>display: inline-block</code> for inline flow with dimensions</li>
+                        </ul>
+                        <p><strong>Table display is still useful for:</strong></p>
+                        <ul>
+                            <li>Emulating table layout without table semantics</li>
+                            <li>Vertical centering (before flexbox was widely supported</li>
+                            <li>Equal height columns (before flexbox/grid)</li>
+                        </ul>
+                    </div>
+                </div>
+             </div>
+
 
 
 
