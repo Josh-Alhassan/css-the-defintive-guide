@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles.css">
+    <title>Chapter 7 - The Box Model</title>
+</head>
+<body>
+
+    <!-- 1. BASICS BOXES -->
+     <div class="box-model-demo">
+        <h1>The CSS Box Model</h1>
+
+        <div class="visual-box">
+            <div class="box-label content-label">Content Area</div>
+            <div class="box-label padding-label">Padding</div>
+            <div class="box-label border-label">Border</div>
+            <div class="box-label margin-label">Margin</div>
+        </div>
+
+        <div style="margin-top:20px; background: #2c3e50; color:white; padding: 15px">
+            <h3>Box Dimensions Calculation</h3>
+            <p><strong>With box-sizing: content-box (default):</strong></p>
+            <p>Total width = width + padding-left + padding-right + border-left + border-right + margin-left + margin-right</p>
+            <p>Total height = height + padding-top + padding-bottom + border-top + border-bottom + margin-top + margin-bottom</p>
+        </div>
+
+        <h2>The box-sizing Property</h2>
+        <div class="box-sizing-demo">
+            <div class="content-box">
+                <h3>content-box (Default)</h3>
+                <p>Width: 200px + 40px padding + 20px border = 260px total</p>
+            </div>
+
+            <div class="border-box">
+                <h3>border-box (Recommended)</h3>
+                <p>Width: 200px total (includes padding and border)</p>
+            </div>
+        </div>
+
+        <div style="background: #e8f4f8; padding: 20px; margin-top: 20px">
+            <h3>Best Practice</h3>
+            <p>Always use this reset at the top of your CSS:</p>
+            <pre style="background: #2c3e50; color: white; padding: 10px">
+                *,
+                *::before,
+                *::after {
+                    box-sizingL border-box;
+                }
+            </pre>
+            <p>This makes layout calculations predictable and intuitive.</p>
+        </div>
+     </div>
+
+     <!-- The Containing Block -->
+      <div class="containing-block-demo">
+        <h1>The Containing Block Concept</h1>
+
+        <h2>Percentage Sizing Based on Containing Block</h2>
+
+        <div class="grandparent">
+            Grandparent: 500px x 300px
+
+            <div class="parent">
+                Parent: 80% x 70% = 400px x 210px
+
+                <div class="child">
+                    Child: 50% x 50% = 200px x 105px
+                </div>
+                <div class="absolute-child">
+                    Absolute Child
+                </div>
+            </div>
+        </div>
+
+        <div class="percentage-demo">
+            <h3>How Percenrages Work</h3>
+            <div class="percentage-box">
+                Containing Block: 400px x 200px
+
+                <div class="percentage-inner">
+                    Inner Box: <br>
+                    top: 10% (20px) <br>
+                    left: 25% (100px) <br>
+                    width: 50% (200px) <br>
+                    height: 30% (60px)
+                </div>
+            </div>
+
+            <ul style="margin-top: 20px">
+                <li><code>width: 50%</code> = 50% of containing block's width</li>
+                <li><code>height: 30%</code> 30% of containing block's height</li>
+                <li><code>top: 10%</code> = 10% of containing block's height</li>
+                <li><code>left: 25%</code> = 25% of containing block's width</li>
+            </ul>
+        </div>
+
+        <div style="background: #e8f4f8; padding: 20px; margin-top: 20px;">
+            <h3>Key Points About Containing Blocks</h3>
+            <ol>
+                <li>Every element has a containing block</li>
+                <li>Percentage values are calculated relative to the containing block</li>
+                <li>The root element's (&lt;html&gt;) containing block is the <strong>initial containing block</strong> (viewport)</li>
+                <li>Positioned elements create new containing blocks for their descendants</li>
+            </ol>
+
+        </div>
+      </div>
+    
+</body>
+</html>

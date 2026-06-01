@@ -585,3 +585,94 @@ html {
     color: #e74c3c;
     font-weight: bold;
 }
+
+
+/* ********************** */
+/* Writing Mode */
+/* ********************** */
+
+.writing-mode-demo {
+    max-width: 900px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+}
+
+.demo-block {
+    margin-bottom: 30px;
+    padding: 20px;
+    width: 90%;
+    border: 2px solid #3498db;
+}
+
+.horizontal-tb {
+    writing-mode: horizontal-tb;
+    height: 150px;
+    background: #f0f8ff;
+}
+
+.vertical-rl {
+    writing-mode: vertical-rl;
+    height: 300px;
+    background: #fff0f5;
+}
+
+.vertical-lr {
+    writing-mode: vertical-lr;
+    height: 300px;
+    background: #f0fff0;
+}
+
+.sidebar {
+    writing-mode: vertical-rl;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    width: 40px;
+    height: 300px;
+    float: left;
+    margin-right: 20px;
+}
+
+.content {
+    overflow: hidden;
+}
+
+/* *************************
+   * Text Orientation
+   ************************* */
+
+.orientation-demo {
+    max-width: 700px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+}
+
+.demo-block {
+    writing-mode: vertical-rl;
+    height: 200px;
+    margin-bottom: 30px;
+    border: 2px solid #e74c3c;
+    background: #f8f9fa;
+}
+
+.mixed {
+    text-orientation: mixed;
+    background: #f0f8ff;
+}
+
+.upright {
+    text-orientation: upright;
+    background: #fff0f5;
+}
+
+.sideways {
+    text-orientation: sideways;
+    background: #f9f9e8;
+}
+
+.glyph {
+    font-size: 2rem;
+    margin-right: 20px;
+}

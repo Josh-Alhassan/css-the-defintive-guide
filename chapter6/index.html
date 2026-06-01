@@ -553,7 +553,80 @@
     </div>
 
     <!-- WRITING MODES -->
-     
+     <div class="writing-mode-demo">
+        <h1>Writing Modes</h1>
+
+        <div class="demo-block horizontal-tb">
+            <h2>writing-mode: horizontal-tb (Default)</h2>
+            <p>This is standard horizontal text flowing from top to bottom, left to right (for English)</p>
+            <p>Text flows horizontally, lines stack vertically.</p>
+        </div>
+
+        <div class="demo-block vertical-rl">
+            <h2>writing-mode: vertical-rl</h2>
+            <p>This text flows vertically, from top to bottom, right to left</p>
+            <p>Common in traditional Japanese, Chinese, and Korean writing.</p>
+            <p>Each line starts at the right and moves left.</p>
+        </div>
+
+        <div class="demo-block vertical-lr">
+            <h2>writing-mode: vertical-lr</h2>
+            <p>This text flows vertically, from top to bottom, left to right.</p>
+            <p>Less common, but used in some Mongolian scripts</p>
+            <p>Each line starts at the left and moves to the right</p>
+        </div>
+
+        <h2>Practical Example: Vertical Sidebar</h2>
+        <div class="sidebar">
+            <h3>NAVIGATION</h3>
+            <ul style="list-style: none; padding: 0;">
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Portfolio</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h3>Main Content Area</h3>
+            <p>This shows how writing-mode can be used for creative layouts like vertical navigation.</p>
+            <p>The sidebar uses <code>writing-mode: vertical-rl</code> to create a traditional japanese-style navigation</p>
+        </div>
+
+        <div style="clear: both;"></div>
+     </div>
+
+
+     <!-- CHANGING TEXT ORIENTATION -->
+      <div class="orientation-demo">
+        <h1>Text Orientation</h1>
+        <p>All examples use <code>writing-mode: vertical-rl</code> with different text-orientation values</p>
+
+
+        <div class="demo-block mixed">
+            <h2>text-orientation: mixed (Default)</h2>
+            <p>Latin characters are rotated 90 degrees clockwise. CJK characters remain upright.</p>
+            <p>Hello 世界 🌍 2024</p>
+            <p><span class="glyph">↻</span> Latin text rotated, ideagrams upright</p>
+        </div>
+        
+        <div class="demo-block upright">
+            <h2>text-orientation: upright</h2>
+            <p>All characters are rendered upright, but laid out vertically.</p>
+            <p>Hello World 今⽇は</p>
+            <p><span class="glyph">↑</span> All characters upright</p>
+        </div>
+
+        <div class="demo-block sideways">
+            <h2>text-orientation: sideways</h2>
+            <p>All characters are rendered sideways as if in horizontal layout.</p>
+
+            <p>Hello World こんにちは</p>
+            <p><span class="glyph">→</span> All text sideways (like rotated horizontal)</p>
+            
+        </div>
+      </div>
 
 </body>
 

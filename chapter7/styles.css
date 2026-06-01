@@ -1,0 +1,152 @@
+.box-model-demo {
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+.visual-box {
+    /* Content Box */
+    width: 300px;
+    height: 150px;
+
+    /* Padding */
+    padding: 30px;
+
+    /* Border */
+    border: 10px solid #3498db;
+
+    /* Margin */
+    margin: 40px;
+
+    /* Background colors to visualize each area */
+    background-color: #2ecc71;
+
+    /* Only show background in content area */
+    background-clip: content-box;
+
+    /* For visualization */
+    position: relative;
+    box-shadow: 0 0 0 40px rgba(231, 76, 60, 0.2);
+}
+
+.box-label {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.content-label {
+    top: 10px;
+    left: 10px;
+}
+
+.padding-label {
+    top: -15px;
+    left: 150px;
+}
+
+.border-label {
+    top: 75px;
+    right: -25px;
+}
+
+.box-sizing-demo {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.content-box {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 10px solid #3498db;
+    background: #2ecc71;
+    box-sizing: content-box;
+}
+
+.border-box {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 10px solid #3498db;
+    background: #e74c3c;
+    box-sizing: border-box; /* Modern standard */
+}
+
+/* *********************** */
+/* The Containing Block Concept */
+/* *********************** */
+
+.containing-block-demo {
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+.grandparent {
+    width: 500px;
+    height: 300px;
+    border: 3px solid #2c3e50;
+    background: #ecf0f1;
+    padding: 20px;
+    position: relative; /* Establishes a containing block */
+}
+
+.parent {
+    width: 80%;
+    height: 70%;
+    border: 3px solid #3498db;
+    padding: 15px;
+    background: #a2d9f4;
+}
+
+.child {
+    width: 50%;
+    height: 50%;
+    border: 3px solid #2ecc71;
+    padding: 10px;
+    background: #a9dfbf;
+}
+
+.absolute-child {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 100px;
+    height: 50px;
+    background: #e74c3c;
+    color: white;
+    padding: 10px;
+}
+
+.percentage-demo {
+    margin-top: 30px;
+    background: #34495e;
+    padding: 20px;
+    color: white;
+}
+
+.percentage-box {
+    width: 400px;
+    height: 200px;
+    border: 2px solid #f1c40f;
+    position: relative;
+    background: #2c3e50;
+}
+
+.percentage-inner {
+    position: absolute;
+    top: 10%;
+    left: 25%;
+    width: 50%;
+    height: 30%;
+    background: #e74c3c;
+}
